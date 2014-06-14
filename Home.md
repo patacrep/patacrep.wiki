@@ -1,1 +1,0 @@
-Welcome to the songbook-core wiki!
