@@ -15,5 +15,5 @@
 6. Update README
   * Installation
   * Look for other outdated information
-7. Apply tag
+7. Apply git tag
 8. Advertise the new version
