@@ -14,7 +14,7 @@
   * previous version number;
   * year of previous version (to update stuff like `Copyright 2012 The Patacrep team`);
   * the word `TODO`.
-5. Build and publish packages (tar.gz, Debian/Ubuntu, Windows, etc.)
+5. Build and publish packages (tar.gz, Debian/Ubuntu, Windows, etc.). See the [[Packaging]] page for more informations.
 6. Update README
   * Installation
   * Look for other outdated information
