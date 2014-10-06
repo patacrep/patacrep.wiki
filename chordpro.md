@@ -11,6 +11,7 @@ Voici la liste des balises utilisées pour le format chordpro. Les balises coch�
 - [ ] ``title`` ``t`` ``subtitle`` ``st`` : Titres et sous-titre. La première balise ``title`` (ou ``t``) désigne le titre principal, les autres balises désignent les autres titres (il n'y a alors pas de différences entre titres et sous-titres).
 - [x] ``key`` : Tonalité. La tonalité doit être renseignée dans le format [A-G]\([b#][m]), soit par exemple `A` ou `Gbm`. 
 - [x] ``tag`` : Étiquette. Utiliser plusieurs fois cette balise pour plusieurs tags.
+- [ ] ``language`` langue principale de la chanson.
 
 - [ ] ``album`` ``a`` : Album.
 - [ ] ``artist`` ``by`` : Artiste. TODO Comment faire pour plusieurs artistes (par exemple, une musique de Jean Boyer chantée par Brassens) ?
