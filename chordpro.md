@@ -9,7 +9,7 @@ Voici la liste des balises utilisées pour le format chordpro. Les balises coch�
 ## Metadonnées
 
 - [ ] ``title`` ``t`` ``subtitle`` ``st`` : Titres et sous-titre. La première balise ``title`` (ou ``t``) désigne le titre principal, les autres balises désignent les autres titres (il n'y a alors pas de différences entre titres et sous-titres).
-- [x] ``key`` : Tonalité. TODO : Dans quel format doit être indiquée la tonalité ?
+- [x] ``key`` : Tonalité. La tonalité doit être renseignée dans le format [A-G]([b#][m]), soit par exemple `A` ou `Gbm`. 
 - [x] ``tag`` : Étiquette. Utiliser plusieurs fois cette balise pour plusieurs tags.
 
 - [ ] ``album`` ``a`` : Album.
@@ -36,7 +36,7 @@ Voici la liste des balises utilisées pour le format chordpro. Les balises coch�
 - [x] ``comment`` ``c`` : Équivalent à ``\textnote``
 - [x] ``guitar_comment`` ``gc`` : Équivalent à ``\musicnote``
 - [x] ``start_of_chorus`` ``soc`` ``end_of_chorus`` ``eoc`` : Refrain
-- [x] ``start_of_tab`` ``sot`` ``end_of_tab`` ``eot`` : Tablatures. TODO Quel est le format de ces tablatures ?
+- [x] ``start_of_tab`` ``sot`` ``end_of_tab`` ``eot`` : Tablatures. Ces tablatures sont des tablatures ASCII qui seront rendues dans une police à chasse fixe.
 - [x] ``define`` : Définition de diagrammes d'accords
   - Format du diagramme ``<chord> base-fret <base> frets <Low-E> <A> <D> <G> <B> <E>``.
 - [x] ``start_of_bridge`` ``sob`` ``end_of_bridge`` ``eob`` : Bridge.
