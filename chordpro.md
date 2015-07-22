@@ -58,4 +58,4 @@ Voici les pages décrivant les variantes du format utilisées par d'autres logic
 - http://home.online.no/~oeborger/skript/choprodirectives.html
 - http://linkesoft.com/songbook/manual.html#chordproformat
 - http://linkesoft.com/songbook/chordproformat.html
-- http://onsongapp.com/manual/index.php?topic=ChordPro%20Format
+- http://onsongapp.com/docs/features/formats/chordpro/
