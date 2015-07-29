@@ -25,6 +25,8 @@ Voici la liste des balises utilisées pour le format chordpro. Les balises coch�
 - [ ] ``copyright`` : Champs `copyright` de songs.
 - [x] ``cover`` : Image (fichier présent dans le même répertoire que le fichier de chanson).
 - [ ] ``vcover`` : Image (fichier présent dans le répertoire `<datadir>/img`, ou relatif à `<datadir>`.
+> La balise `cover` couvre les deux das de figure : elle est remplacée par `vcover` par l'interpréteur si nécéssaire -- [paternal & oliverpool](https://github.com/patacrep/patadata/issues/19#issuecomment-125765097)
+
 - [x] ``capo`` : Entier.
 
 ## Partition
