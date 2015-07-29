@@ -22,6 +22,8 @@ Voici la liste des balises utilisées pour le format chordpro. Les balises coch�
 
   > Ma préférence va à la combinaison des deux premières propositions. -- spalax
 
+  > Ok pour les deux premières propositions (soit des balises différentes, soit les artistes sont séparés par de la ponctuation : `,` ou `;`) -- [paternal & oliverpool](https://github.com/patacrep/patadata/issues/19#issuecomment-123645274)
+
 - [ ] ``copyright`` : Champs `copyright` de songs.
 - [x] ``cover`` : Image (fichier présent dans le même répertoire que le fichier de chanson).
 - [ ] ``vcover`` : Image (fichier présent dans le répertoire `<datadir>/img`, ou relatif à `<datadir>`.
