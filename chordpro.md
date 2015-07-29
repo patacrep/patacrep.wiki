@@ -14,7 +14,7 @@ Voici la liste des balises utilisées pour le format chordpro. Les balises coch�
 - [ ] ``language`` langue principale de la chanson.
 
 - [ ] ``album`` ``a`` : Album.
-- [ ] ``artist`` ``by`` : Artiste. TODO Comment faire pour plusieurs artistes (par exemple, une musique de Jean Boyer chantée par Brassens) ?
+- [x] ``artist`` ``by`` : Artiste. TODO Comment faire pour plusieurs artistes (par exemple, une musique de Jean Boyer chantée par Brassens) ?
   - Plusieurs balises `artist` : ``{artist: Georges Brassens}`` ``{artist: Jean Boyer}``
   - Une balise artiste, interprétée comme le champ `by` de ``\beginsong``, et configurable dans le fichier `.sb` (voir la section [auteur](/patacrep/patacrep-doc/blob/405c25f6c0242424f8967668945790b6c89803ee/song.rst#index)) : ``{artist:Paroles et musique de Jean Boyer, chantée par Brassens…``.
   - Des balises spécifiques : ``{lyrics:Jean Boyer}`` ``{singer:Georges Brassens}``.
