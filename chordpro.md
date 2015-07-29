@@ -11,6 +11,8 @@ Voici la liste des balises utilisées pour le format chordpro. Les balises coch�
 - [ ] ``title`` ``t`` ``subtitle`` ``st`` : Titres et sous-titre. La première balise ``title`` (ou ``t``) désigne le titre principal, les autres balises désignent les autres titres (il n'y a alors pas de différences entre titres et sous-titres).
 - [x] ``key`` : Tonalité. La tonalité doit être renseignée dans le format [A-G]\([b#][m]), soit par exemple `A` ou `Gbm`. 
 - [x] ``tag`` : Étiquette. Utiliser plusieurs fois cette balise pour plusieurs tags.
+
+    > Ou séparer par des `;` ou `,` ? -- oliverpool
 - [ ] ``language`` langue principale de la chanson.
 
 - [ ] ``album`` ``a`` : Album.
@@ -51,6 +53,8 @@ Voici la liste des balises utilisées pour le format chordpro. Les balises coch�
 - [ ] ``columns`` : Nombre de colonnes.
 - [ ] ``#`` : Commentaire : les lignes commençant par ce symbole sont ignorées.
 - [ ] ``encoding`` : Encodage du fichier (doit être présent dans les X premières lignes). Je ne suis pas vraiment sûr pour celui-là. Ne pas l'utiliser si on accepte les commentaires (point précédent).
+
+    > Plutôt favorable pour utiliser les commentaires, si cela s'avère nécéssaire -- [paternal & oliverpool](https://github.com/patacrep/patadata/issues/19#issuecomment-125956342)
 - [x] ``meta:<key>`` : Si l'utilisateur (avancé) a défini une nouvelle clef clef au paquet songs, il peut la définir dans ses chansons en utilisant ``{meta:clef:Valeur}``
 
 ## Liens
