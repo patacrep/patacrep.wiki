@@ -29,7 +29,7 @@ La liste des sections et options est la suivante.
     * repeatchords: BOOLEAN
     * lilypond: BOOLEAN
     * instruments: LISTE[guitar, ukulele]
-    * display: BOOLEAN (anciennement `booktype=chorded` ou `booktype=lyrics`)
+    * show: BOOLEAN (anciennement `booktype=chorded` ou `booktype=lyrics`)
     * notation: ENUM[alphascale, solfedge] : J'hésite : dans la section display ?
 * authors : Comment sont analysés les auteurs
     * separators: LISTE
