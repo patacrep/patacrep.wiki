@@ -24,7 +24,7 @@ La liste des sections et options est la suivante.
     * encoding: STRING
     * notes: ENUM[alphascale, solfedge] : J'hésite : dans la section display ?
 * display : Définies quels éléments afficher ou masquer
-    * diagram : ENUM[important, none, all] (anciennement `importantdiagramonly`)
+    * diagram : ENUM[important, none, all] \(anciennement `importantdiagramonly`)
     * repeatchords: BOOLEAN
     * lilypond: BOOLEAN
     * pictures: BOOLEAN
