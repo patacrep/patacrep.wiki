@@ -22,14 +22,15 @@ La liste des sections et options est la suivante.
     * datadir: LISTE
     * content: STRING interprétée en JSON
     * encoding: STRING
-    * notes: ENUM[alphascale, solfedge] : J'hésite : dans la section display ?
-* display : Définies quels éléments afficher ou masquer
-    * diagram : ENUM[important, none, all] \(anciennement `importantdiagramonly`)
+    * pictures: BOOLEAN
+* chords : Options relatives aux accords
+    * diagramreminder : ENUM[important, none, all] \(anciennement `importantdiagramonly`)
+    * diagrampage : BOOLEAN Montrer la page d'accords
     * repeatchords: BOOLEAN
     * lilypond: BOOLEAN
-    * pictures: BOOLEAN
     * instruments: LISTE[guitar, ukulele]
-    * chords: BOOLEAN (anciennement `booktype=chorded` ou `booktype=lyrics`)
+    * display: BOOLEAN (anciennement `booktype=chorded` ou `booktype=lyrics`)
+    * notation: ENUM[alphascale, solfedge] : J'hésite : dans la section display ?
 * authors : Comment sont analysés les auteurs
     * separators: LISTE
     * ignore: LISTE
