@@ -30,7 +30,7 @@ La liste des sections et options est la suivante.
     * lilypond: BOOLEAN
     * instruments: LISTE[guitar, ukulele]
     * show: BOOLEAN (anciennement `booktype=chorded` ou `booktype=lyrics`)
-    * notation: ENUM[alphascale, solfedge] : J'hésite : dans la section display ?
+    * notation: ENUM[alphascale, solfedge]
 * authors : Comment sont analysés les auteurs
     * separators: LISTE
     * ignore: LISTE
