@@ -13,7 +13,7 @@ Voici la liste des balises utilisées pour le format chordpro. Les balises coch�
 - [x] ``tag`` : Étiquette. Utiliser plusieurs fois cette balise pour plusieurs tags.
 
     > Ou séparer par des `;` ou `,` ? -- oliverpool
-- [ ] ``language`` langue principale de la chanson.
+- [x] ``lang`` ``language`` Code langue (usuellement 2 lettres) représentant la langue principale de la chanson : (fr, en, de, es, it, pt) [#124](https://github.com/patacrep/patacrep/pull/124)
 
 - [ ] ``album`` ``a`` : Album.
 - [x] ``artist`` ``by`` : Artiste. TODO Comment faire pour plusieurs artistes (par exemple, une musique de Jean Boyer chantée par Brassens) ?
