@@ -2,10 +2,6 @@
 
 Voici la liste des balises utilisées pour le format chordpro. Les balises cochées sont celles pour lesquelles il y a consensus.
 
-## Ignorée
-
-- [ ] `new_song` `ns` : Commencer une nouvelle chanson. Pour le moment, on n'accepte qu'une chanson par fichier. Donc l'analyseur affiche un warning « Balise ignorée », mais il compile normalement.
-
 ## Metadonnées
 
 - [ ] ``title`` ``t`` ``subtitle`` ``st`` : Titres et sous-titre. La première balise ``title`` (ou ``t``) désigne le titre principal, les autres balises désignent les autres titres (il n'y a alors pas de différences entre titres et sous-titres).
@@ -56,6 +52,10 @@ Voici la liste des balises utilisées pour le format chordpro. Les balises coch�
 
     > Plutôt favorable pour utiliser les commentaires, si cela s'avère nécéssaire -- [paternal & oliverpool](https://github.com/patacrep/patadata/issues/19#issuecomment-125956342)
 - [x] ``meta:<key>`` : Si l'utilisateur (avancé) a défini une nouvelle clef clef au paquet songs, il peut la définir dans ses chansons en utilisant ``{meta:clef:Valeur}``
+
+## Ignorée
+
+- [ ] `new_song` `ns` : Commencer une nouvelle chanson. Pour le moment, on n'accepte qu'une chanson par fichier. Donc l'analyseur affiche un warning « Balise ignorée », mais il compile normalement.
 
 ## Liens
 
