@@ -35,7 +35,7 @@ Voici la liste des balises utilisées pour le format chordpro. Les balises coch�
 
 ## Partition
 
-- [ ] ``lilypond`` : Fichier `.ly`.
+- [x] ``lilypond`` : Fichier `.ly`. Le chemin doit être relatif à la chanson ou à un datadir [#125](https://github.com/patacrep/patacrep/pull/125)
 
 ## Musique
 
