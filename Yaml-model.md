@@ -30,11 +30,12 @@ authors : # Comment sont analysés les auteurs
 titles : # Comment sont analysés les titres
   prefix: LISTE
 
-latex : # Des choses spécifiques au LaTeX
-  template: STRING
-  classoptions: STRING
-
 template: # Des choses spécifiques au template
+  file: STRING
+  latex : # Des choses spécifiques au LaTeX
+    classoptions: STRING
+
+  # Peut dépendre fortement du template
   color : # Des couleurs
     songnumber: STRING
     notebg: STRING
