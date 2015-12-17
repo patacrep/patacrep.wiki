@@ -34,19 +34,20 @@ latex : # Des choses spécifiques au LaTeX
   template: STRING
   classoptions: STRING
 
-color : # Des couleurs
-  songnumber: STRING
-  notebg: STRING
-  indexbg: STRING
+template: # Des choses spécifiques au template
+  color : # Des couleurs
+    songnumber: STRING
+    notebg: STRING
+    indexbg: STRING
 
-titlepage : #Configuration de la page de garde
-  title: STRING
-  author: STRING
-  subtitle: STRING
-  version: STRING
-  url: STRING
-  email: STRING
-  picture: STRING
-  picturecopyright: STRING
-  footer: STRING
+  titlepage : #Configuration de la page de garde
+    title: STRING
+    author: STRING
+    subtitle: STRING
+    version: STRING
+    url: STRING
+    email: STRING
+    picture: STRING
+    picturecopyright: STRING
+    footer: STRING
 ```
