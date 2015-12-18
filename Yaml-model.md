@@ -30,18 +30,19 @@ authors : # Comment sont analysés les auteurs
 titles : # Comment sont analysés les titres
   prefix: LISTE
 
-template: # Des choses spécifiques au template
-  file: STRING
-  latex : # Des choses spécifiques au LaTeX
+template: # Des choses spécifiques aux templates
+  default.tex:
+    title: STRING
+    author: STRING
     classoptions: STRING
 
-  # Peut dépendre fortement du template
-  color : # Des couleurs
-    songnumber: STRING
-    notebg: STRING
-    indexbg: STRING
+  patacrep.tex:
+    bgcolor : # Des couleurs
+      songnumber: STRING
+      note: STRING
+      index: STRING
 
-  titlepage : #Configuration de la page de garde
+    #Configuration de la page de garde
     title: STRING
     author: STRING
     subtitle: STRING
