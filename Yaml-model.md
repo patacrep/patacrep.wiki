@@ -14,13 +14,13 @@ book:
   pictures: BOOLEAN
 
 chords: # Options relatives aux accords
-  diagramreminder : ENUM[important, none, all] (anciennement importantdiagramonly)
+  diagramreminder : CHOICE[important, none, all] (anciennement importantdiagramonly)
   diagrampage : BOOLEAN Montrer la page d'accords
   repeatchords: BOOLEAN
   lilypond: BOOLEAN
-  instruments: ENUM[guitar, ukulele]
+  instruments: CHOICE[guitar, ukulele]
   show: BOOLEAN (anciennement booktype=chorded ou booktype=lyrics)
-  notation: ENUM[alphascale, solfedge]
+  notation: CHOICE[alphascale, solfedge]
 
 authors : # Comment sont analysés les auteurs
   separators: LISTE
