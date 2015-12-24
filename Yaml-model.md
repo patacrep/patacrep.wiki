@@ -38,14 +38,15 @@ template: # Des choses spécifiques aux templates
     classoptions: STRING
 
   patacrep.tex:
-    bgcolor : # Des couleurs
+    color: # Des couleurs
+      songlink: STRING
+      hyperlink: STRING
+    bgcolor:
       songnumber: STRING
       note: STRING
       index: STRING
 
     #Configuration de la page de garde
-    title: STRING
-    author: STRING
     subtitle: STRING
     version: STRING
     url: STRING
