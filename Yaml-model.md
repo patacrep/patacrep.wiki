@@ -12,6 +12,7 @@ book:
   datadir: LISTE
   encoding: STRING
   pictures: BOOLEAN
+  template: STRING
 
 chords: # Options relatives aux accords
   diagramreminder : CHOICE[important, none, all] (anciennement importantdiagramonly)
