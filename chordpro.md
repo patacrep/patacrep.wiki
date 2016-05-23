@@ -50,8 +50,8 @@ Voici la liste des balises utilisées pour le format chordpro. Les balises coch�
 - [ ] ``#`` : Commentaire : les lignes commençant par ce symbole sont ignorées.
 - [ ] ``encoding`` : Encodage du fichier (doit être présent dans les X premières lignes). Je ne suis pas vraiment sûr pour celui-là. Ne pas l'utiliser si on accepte les commentaires (point précédent).
 
-    > Plutôt favorable pour utiliser les commentaires, si cela s'avère nécéssaire -- [paternal & oliverpool](https://github.com/patacrep/patadata/issues/19#issuecomment-125956342)
-- [x] ``meta:<key>`` : Si l'utilisateur (avancé) a défini une nouvelle clef clef au paquet songs, il peut la définir dans ses chansons en utilisant ``{meta:clef:Valeur}``
+    > Plutôt favorable pour utiliser les commentaires, si cela s'avère nécessaire -- [paternal & oliverpool](https://github.com/patacrep/patadata/issues/19#issuecomment-125956342)
+- [x] ``meta:<key>`` : Si l'utilisateur (avancé) a défini une nouvelle clef clef au paquet songs, il peut la définir dans ses chansons en utilisant ``{meta:clef:Valeur}`` [#220]
 
 ## Ignorée
 
