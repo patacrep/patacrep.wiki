@@ -68,3 +68,4 @@ Voici les pages décrivant les variantes du format utilisées par d'autres logic
 - http://linkesoft.com/songbook/chordproformat.html
 - http://onsongapp.com/docs/features/formats/chordpro/
 - http://www.845tools.com/blog/index.php/2012/10/11/introducing-the-new-chordpro-viewer-in-guitartapp/
+- http://www.gillesmaire.com/tiki-index.php?page=chordV
